@@ -1,4 +1,4 @@
-Stories/Tasks
+# **Stories/Tasks**
 
 Please see the list below of how we would like the stories/tasks to be produced moving forward. 
 
@@ -10,20 +10,33 @@ All new tickets to be discussed with BA so the information can be gained to writ
 
 
 
-Story/tasks
+
+
+
+****Story/tasks****
 
 High level description of the ticket and how it links to the milestone (this will be useful as discussed George?) Preferably at the start?
 
 User story for the feature: “As a user I want to … so that …”
+
 Acceptance criteria “GIVEN”, “WHEN”, “THEN”
+
 Description/Further information
+
 Definition of Done
+
 Developer notes
+
 Relevant links
+
 Screenshots 
+
 Relevance of story/task to the milestone outcomes
+
 As JIRA tickets can only have one person assigned to them please tag anyone in the comments section so they are aware on an action against them
+
 Please add all relevant information (that was not added when the ticket was created) into the comments section). Additional links, screenshots etc.
+
 Story points estimation clarity 
 
 
@@ -32,15 +45,15 @@ Story points estimation clarity
 
 
 
-Please see TNA Trello format (thanks George)- we can discuss what items could be used in the above format?
 
 
 
 
 
-TNA - Trello format
+### TNA - Trello format (for reference)
 
 Background
+
 This section can be used to include any background information to support the card requirements.
 For instance this could include:
 Links to relevent UX Research details.
@@ -48,6 +61,7 @@ Technical constraints.
 Link and references to related work
  
 Acceptance Criteria
+
 This is for positioning the requirements from the user perspective. It should form a statement-like structure that unearths the reason why we need the work to be completed. There is no solution implied in an AC.
 Each statement is usually written in two parts, the NEED and the VALUE, here's an example:
 (THE NEED)
@@ -59,6 +73,7 @@ Allocate an incoming judgment to myself that is yet to be allocated.
 Take over the work of an allocated judgment by allocating i to myself; this could be for unexpected absence, work pressure, support etc.
  
 Requirements
+
 The requirements usually consists of a list of parameters we should adhere too or within - these are usually a mix of technical, standards or user based needs.
 Here’s an example:
 We must be able to recall all editor activity notes in the future if anyone wan to see them.
