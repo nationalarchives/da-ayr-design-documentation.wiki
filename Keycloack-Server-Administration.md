@@ -59,6 +59,10 @@ In "Members" tab, press "Add member" and select the desired user.
 
 <img width="983" alt="Screenshot 2023-02-01 at 11 05 04" src="https://user-images.githubusercontent.com/38782977/216026115-c287f4b0-d966-45dc-8f32-a065fcb730d1.png">
 
+# Creating a new resource
+
+Client, "Authorization" tab
+
 # Multi Factor Authentication
 
 ### Enforce new users to configure one time password (OTP)
