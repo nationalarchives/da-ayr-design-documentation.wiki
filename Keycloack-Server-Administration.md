@@ -22,11 +22,19 @@ Once in the client details page, in `Access settings`, fill in the following fie
 
 <img width="843" alt="Screenshot 2023-02-01 at 10 39 12" src="https://user-images.githubusercontent.com/38782977/216020716-cf891414-b474-4c32-9f02-18b4bd01a20d.png">
 
-The most important one is `Valid redirect URI`
+The most important one is `Valid redirect URIs`. This is the URL the client app will initiate the request from.
 
 In the "Credentials" tab, copy the client secret and store it in the client app secret repository.
 
 # Creating new users
+
+Left side menu "Users", then "Add user"
+<img width="1225" alt="Screenshot 2023-02-01 at 10 47 32" src="https://user-images.githubusercontent.com/38782977/216022611-38473a0f-18a5-4227-8676-3f828d29f3cc.png">
+
+In "Create user" page, fill in Username and Email fields. These are mandatory fields. Please note that Keycloack only flags Username as mandatory but Django needs both Username and Email. First name and last name are not mandatory and not necessary for development purposes. In production these should also be mandatory.
+<img width="1232" alt="Screenshot 2023-02-01 at 10 51 57" src="https://user-images.githubusercontent.com/38782977/216023322-ce052a95-832f-4dd4-ab23-0b0839487439.png">
+
+In "Credentials" tab, press "Set password" and enter a password. For development purposes Temporary toggle should be switched to off. In production it should be on.
 
 
 
