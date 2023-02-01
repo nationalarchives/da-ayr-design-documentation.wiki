@@ -34,7 +34,27 @@ Left side menu "Users", then "Add user"
 In "Create user" page, fill in Username and Email fields. These are mandatory fields. Please note that Keycloack only flags Username as mandatory but Django needs both Username and Email. First name and last name are not mandatory and not necessary for development purposes. In production these should also be mandatory.
 <img width="1232" alt="Screenshot 2023-02-01 at 10 51 57" src="https://user-images.githubusercontent.com/38782977/216023322-ce052a95-832f-4dd4-ab23-0b0839487439.png">
 
-In "Credentials" tab, press "Set password" and enter a password. For development purposes Temporary toggle should be switched to off. In production it should be on.
+In "Credentials" tab, press "Set password" and enter a password. For development purposes "Temporary" toggle should be switched off. In production it should be on.
+
+# Creating new roles
+
+Left side menu "Realm Roles", "Create role".
+
+<img width="1244" alt="Screenshot 2023-02-01 at 11 02 14" src="https://user-images.githubusercontent.com/38782977/216025415-a11fc9d9-a6b5-48f6-9425-fb671aaa620e.png">
 
 
+# Creating new groups
 
+Left side menu "Groups", "Create group".
+<img width="1247" alt="Screenshot 2023-02-01 at 11 00 16" src="https://user-images.githubusercontent.com/38782977/216025073-f19a25dd-75d4-41c0-b7aa-bb27de9b41a0.png">
+
+### Assign roles to groups
+
+In "Role Mapping" tab, press "Assign role" and select the desired role.
+<img width="1238" alt="Screenshot 2023-02-01 at 11 03 32" src="https://user-images.githubusercontent.com/38782977/216025752-ae476d32-9318-404e-8dd3-f92154a8b18d.png">
+
+### Assign user to groups
+
+In "Members" tab, press "Add member" and select the desired user.
+
+<img width="983" alt="Screenshot 2023-02-01 at 11 05 04" src="https://user-images.githubusercontent.com/38782977/216026115-c287f4b0-d966-45dc-8f32-a065fcb730d1.png">
